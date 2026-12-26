@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PAASHAN – Services</title>
+<meta name="claude:search" content="Landing page for PAASHAN, a creative agency from Narayanganj, Bangladesh. Browse nine services across PR and marketing, corporate events and data management on a pinned-notes board, add the ones you need to a brief and send it on WhatsApp. Navy, violet and orange brand style.">
+<link href="https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&family=Lora:ital@1&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#171A4E;--violet:#704AE8;--orange:#FF914D;--bg:#F8F9FD;--surface:#fff;--ink:#181B2C;--muted:#4A4E6B;--line:#D3D7EA;--link:#5B35D5;
+--slab:"Rockwell","Arvo",Georgia,serif;--ital:"Calisto MT","Lora",Georgia,serif;--ui:"Poppins",system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101236;--surface:#1B1E55;--ink:#F1F2FB;--muted:#BDC0E0;--line:#363B80;--link:#B9A6FF}}
+:root[data-theme="dark"]{--bg:#101236;--surface:#1B1E55;--ink:#F1F2FB;--muted:#BDC0E0;--line:#363B80;--link:#B9A6FF}
+*,*::before,*::after{box-sizing:inherit}
+html{-webkit-text-size-adjust:100%;font-size:clamp(16px,calc(.55vw + 11px),21px);scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.55 var(--ui);overflow-wrap:break-word}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.wrap{max-width:70rem;margin:0 auto;padding:0 max(clamp(16px,4vw,32px),env(safe-area-inset-right,0px)) 0 max(clamp(16px,4vw,32px),env(safe-area-inset-left,0px))}
+h1,h2,h3{font-family:var(--slab);font-weight:700;line-height:1.15;margin:0}
+.hero{background:var(--navy);color:#fff;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:56px 56px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 16px;padding:18px 0}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:700 1.35rem var(--slab);letter-spacing:.02em}
+.top nav{display:flex;gap:6px}
+.top nav a{color:#fff;text-decoration:none;padding:12px 12px;min-height:44px;font-size:.9rem}
+.top nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.heroGrid{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center;padding:36px 0 64px}
+.hero h1{font-size:clamp(2.1rem,5.4vw,3.6rem)}
+.hero .sub{font:italic 1.15rem/1.5 var(--ital);color:#D8D5F7;margin:18px 0 0;max-width:34ch}
+.mark{width:100%;max-width:300px;justify-self:center}
+.need{background:#fff;color:var(--navy);padding:22px;border-radius:4px;border-left:10px solid var(--orange)}
+.need h2{font-size:1.25rem;margin-bottom:12px}
+.need button{display:block;width:100%;text-align:left;margin-top:8px;min-height:48px;padding:10px 14px;border:2px solid var(--navy);background:#fff;color:var(--navy);font:500 .98rem var(--ui);cursor:pointer;border-radius:2px;transition:background .15s,color .15s}
+.need button:active{background:var(--navy);color:#fff}@media (hover:hover){.need button:hover{background:var(--navy);color:#fff}}
+.need small{display:block;font-weight:400;opacity:.8}
+section{padding:clamp(36px,7vw,72px) 0}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px;margin-bottom:26px}
+.head h2{font-size:clamp(1.6rem,3.6vw,2.3rem)}
+.head p{margin:8px 0 0;color:var(--muted);max-width:52ch}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filters button{min-height:44px;padding:8px 16px;border:2px solid var(--navy);background:transparent;color:var(--ink);font:500 .9rem var(--ui);border-radius:999px;cursor:pointer}
+:root[data-theme="dark"] .filters button{border-color:var(--line)}
+.filters button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;margin:0 0 22px;padding:0;list-style:none;font-size:.88rem;color:var(--muted)}
+.legend i{display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px;border:2px solid var(--navy)}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,16rem),1fr));gap:26px 22px;align-items:start;padding-bottom:calc(var(--tray,96px) + 24px)}
+.note{position:relative;border-radius:3px;box-shadow:0 6px 16px rgba(23,26,78,.22);transition:transform .2s,opacity .2s}
+.note:nth-child(odd){transform:rotate(-1deg)}.note:nth-child(even){transform:rotate(.9deg)}
+.note.open,.note:focus-within{transform:none}
+.note[hidden]{display:none}
+.note.pr{background:var(--violet);color:#fff}
+.note.ev{background:var(--orange);color:var(--navy)}
+.note.da{background:#fff;color:var(--navy);border:2px solid var(--navy)}
+.pin{position:absolute;top:-9px;left:50%;width:18px;height:18px;margin-left:-9px;border-radius:50%;background:var(--orange);box-shadow:0 2px 4px rgba(0,0,0,.35);pointer-events:none}
+.note.ev .pin{background:var(--navy)}
+.nh{all:unset;box-sizing:border-box;display:flex;width:100%;gap:14px;align-items:center;padding:22px 18px 18px;cursor:pointer;min-height:44px}
+.nh:focus-visible{outline:3px solid var(--navy);outline-offset:-5px}
+.note.pr .nh:focus-visible{outline-color:#fff}
+.nh div{min-width:0}.nh svg{flex:none;width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nh b{display:block;font:700 1.12rem/1.2 var(--slab)}
+.nh span{display:block;font-size:.88rem;margin-top:3px;opacity:.92}
+.nb{padding:0 18px 18px}
+.nb[hidden]{display:none}
+.nb ul{margin:0 0 14px;padding-left:20px;font-size:.92rem}
+.add{min-height:44px;padding:8px 16px;border:2px solid currentColor;background:transparent;color:inherit;font:600 .9rem var(--ui);border-radius:2px;cursor:pointer}
+.add[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+.note.pr .add[aria-pressed="true"]{background:#fff;border-color:#fff;color:var(--navy)}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:2px solid var(--navy)}
+.tabs button{min-height:56px;border:0;border-right:2px solid var(--navy);background:var(--surface);color:var(--ink);font:600 .95rem var(--ui);cursor:pointer}
+.tabs button:last-child{border-right:0}
+.tabs button[aria-selected="true"]{background:var(--navy);color:#fff}
+:root[data-theme="dark"] .tabs,:root[data-theme="dark"] .tabs button{border-color:var(--line)}
+.panel{background:var(--surface);border:2px solid var(--navy);border-top:0;padding:24px;font-size:1.1rem}
+:root[data-theme="dark"] .panel{border-color:var(--line)}
+.panel strong{font-family:var(--slab);display:block;font-size:1.4rem;margin-bottom:6px}
+.who{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.who li{padding:10px 16px;border:2px solid var(--line);background:var(--surface);border-radius:2px}
+footer{background:var(--navy);color:#fff;padding:48px 0 calc(var(--tray,96px) + 32px)}
+footer h2{font-size:1.7rem}
+footer p{margin:10px 0 0}
+.contact{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:22px;font-weight:500}
+footer a{color:#fff}
+.tray{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#fff;color:var(--navy);border-top:6px solid var(--orange);padding:12px max(20px,env(safe-area-inset-right,0px)) calc(12px + env(safe-area-inset-bottom,0px)) max(20px,env(safe-area-inset-left,0px));box-shadow:0 -6px 20px rgba(0,0,0,.22)}
+.tray .in{max-width:70rem;margin:0 auto;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
+.tray p{margin:0;font-size:.92rem;flex:1 1 260px}
+.tray b{font-family:var(--slab)}
+.tray .acts{display:flex;gap:10px;align-items:center}
+.clear{min-height:44px;padding:0 12px;border:0;background:none;color:var(--navy);text-decoration:underline;font:500 .9rem var(--ui);cursor:pointer}
+.send{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;background:var(--navy);color:#fff;font:600 .95rem var(--ui);text-decoration:none;border-radius:2px}
+.send[aria-disabled="true"]{background:#D3D7EA;color:#4A4E6B;pointer-events:none}
+@media (max-width:760px){.heroGrid{grid-template-columns:1fr;padding-bottom:44px}.mark{max-width:150px;justify-self:start;order:-1}.tabs{grid-template-columns:1fr 1fr}.tabs button:nth-child(2){border-right:0}.tabs button:nth-child(-n+2){border-bottom:2px solid var(--navy)}.top nav a{padding:12px 8px}}@media (max-width:560px){.tray p{flex-basis:100%;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.tray .acts{width:100%}.send{flex:1;justify-content:center}.panel{padding:18px;font-size:1rem}.need{padding:18px}.nh{padding:20px 14px 16px}}@media (max-height:500px) and (orientation:landscape){.heroGrid{padding:14px 0 30px}.tray{padding-top:8px}}@media (min-width:1500px){.board{gap:32px 28px}.hero .sub{max-width:40ch}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="wrap">
+  <div class="top">
+   <a class="brand" href="#top" id="top" aria-label="PAASHAN home"><svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><rect x="6" y="6" width="58" height="58" fill="none" stroke="#704AE8" stroke-width="16"/><rect x="40" y="22" width="9" height="9" fill="#FF914D"/><path d="M70 46V22l26 24z" fill="#FF914D"/><rect x="6" y="70" width="16" height="26" fill="#704AE8"/></svg>PAASHAN</a>
+   <nav aria-label="Sections"><a href="#services">Services</a><a href="#how">How we work</a><a href="#contact">Contact</a></nav>
+  </div>
+  <div class="heroGrid">
+   <div>
+    <h1>Through every hardship, we stand with you</h1>
+    <p class="sub">A creative agency in Narayanganj for PR and marketing, corporate events and data work.</p>
+   </div>
+   <div class="need" role="group" aria-labelledby="needH">
+    <h2 id="needH">What do you need help with?</h2>
+    <button data-need="pr">Get noticed<small>Branding, social media, ads, photo and video, print</small></button>
+    <button data-need="ev">Run an event<small>Planning, branding, on-site team and coverage</small></button>
+    <button data-need="da">Sort out my data<small>Collection, typing and cleaning</small></button>
+   </div>
+  </div>
+ </div>
+</header>
+
+<main>
+<section id="services" aria-labelledby="sH">
+ <div class="wrap">
+  <div class="head">
+   <div><h2 id="sH">Pick what fits, then send it as a brief</h2><p>Open a note to see what’s included. Add the ones you want and we’ll turn them into a WhatsApp message.</p></div>
+   <div class="filters" role="group" aria-label="Filter services">
+    <button data-f="all" aria-pressed="true">All 9</button><button data-f="pr" aria-pressed="false">PR &amp; Marketing</button><button data-f="ev" aria-pressed="false">Events</button><button data-f="da" aria-pressed="false">Data</button>
+   </div>
+  </div>
+  <ul class="legend" aria-label="Colour key"><li><i style="background:var(--violet)"></i>PR &amp; Marketing</li><li><i style="background:var(--orange)"></i>Corporate events</li><li><i style="background:#fff"></i>Data management</li></ul>
+  <div class="board" id="board"></div>
+ </div>
+</section>
+
+<section id="how" aria-labelledby="hH" style="padding-top:0">
+ <div class="wrap">
+  <div class="head"><h2 id="hH">How we work</h2></div>
+  <div class="tabs" role="tablist" aria-label="Steps" id="tabs"></div>
+  <div class="panel" id="panel" role="tabpanel" tabindex="0"></div>
+ </div>
+</section>
+
+<section aria-labelledby="wH" style="padding-top:0">
+ <div class="wrap">
+  <div class="head"><h2 id="wH">Who we work with</h2></div>
+  <ul class="who"><li>Food and fashion businesses</li><li>Garments and industry</li><li>NGOs and INGOs</li><li>Organisations and institutions</li><li>Political leaders and campaigns</li><li>Research and survey projects</li></ul>
+ </div>
+</section>
+</main>
+
+<footer id="contact">
+ <div class="wrap">
+  <h2>Talk to us</h2>
+  <p>PR &amp; Marketing runs on monthly packages. Events and data jobs are quoted per project. No fake accounts, no bought engagement, no empty promises.</p>
+  <div class="contact"><a href="https://www.facebook.com/profile.php?id=61595956812805" target="_blank" rel="noopener">Facebook: Paashan</a><a href="https://wa.me/8801859594728">WhatsApp: 01859594728</a></div>
+ </div>
+</footer>
+
+<div class="tray" role="region" aria-label="Your brief">
+ <div class="in">
+  <p id="trayTxt" aria-live="polite"></p>
+  <div class="acts"><button class="clear" id="clear" hidden>Clear</button><a class="send" id="send" href="#" aria-disabled="true">Send on WhatsApp</a></div>
+ </div>
+</div>
+
+<script>
+const S=[
+{id:"brand",p:"pr",n:"Branding & PR",d:"A name people recognise and trust.",i:'<path d="M20 4 11 13M9 13.5c-2.5 0-3.5 2-3.5 3.5 0 1.5-1 2.5-2 3 3 .5 7-.5 7-3.5 0-1.5-.5-3-1.5-3z"/>',l:["Logo and brand identity","Slogan and key messages","Press notes and media coverage","Election and campaign communication"]},
+{id:"social",p:"pr",n:"Social Media",d:"Stay active and look professional.",i:'<path d="M4 10v4h3l7 4V6l-7 4zM17.5 9a4 4 0 0 1 0 6"/>',l:["Page setup and management","Posting calendar and designed posts","Replies and monitoring","Regular performance reports"]},
+{id:"digital",p:"pr",n:"Digital Marketing",d:"Reach the right people.",i:'<path d="M4 20h16M6 20v-6M11 20v-9M16 20v-4M5 8l5-3 4 2 5-4"/>',l:["Facebook and Instagram ad campaigns","Targeting by area, age and interest","Tracking and regular adjustments","Clear results reports"]},
+{id:"media",p:"pr",n:"Photo & Video",d:"Content that shows your best work.",i:'<rect x="3" y="6.5" width="12" height="11" rx="2"/><path d="m15 10.5 6-3v9l-6-3"/>',l:["Reels and short videos","Promo and brand videos","Event, rally and programme coverage","Product and portrait photography"]},
+{id:"print",p:"pr",n:"Print Design",d:"Looks good on paper and on site.",i:'<path d="M7 9V3.5h10V9M7 17H4.5v-7h15v7H17"/><rect x="7" y="14" width="10" height="6.5"/>',l:["Brochures, flyers, posters","Banners, festoons, billboards","Visiting cards and letterheads","Print-ready files and printing coordination"]},
+{id:"events",p:"ev",n:"Corporate Events",d:"From the first idea to the last guest.",i:'<rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M8 3v4M16 3v4M3.5 10h17m-11 4 2 2 3.5-4"/>',l:["Concept, planning and timeline","Venue, stage, sound, lighting, decor","Registration and guest management","Backdrops, banners and invitations","Photo and video coverage, post-event report"]},
+{id:"collect",p:"da",n:"Data Collection",d:"Reliable information from the field.",i:'<rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="m9.5 11 2 2 3-3.5"/>',l:["Survey and questionnaire design","Field and mobile-based collection","Interviews and feedback"]},
+{id:"entry",p:"da",n:"Data Entry & Typing",d:"Fast, accurate, double-checked.",i:'<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h.01M11 10h.01M15 10h.01M8 14h8"/>',l:["Bangla and English typing","Digitising forms and documents","Entry into Excel, Sheets or your system"]},
+{id:"clean",p:"da",n:"Data Cleaning",d:"Make your data ready to use.",i:'<path d="M4 5h16l-6 7v6l-4 2v-8z"/>',l:["Removing duplicates and errors","Standardising names, dates, numbers","Flagging missing or unusable records","A clean file with a summary of changes"]}];
+const cls={pr:"pr",ev:"ev",da:"da"},lab={pr:"PR & Marketing",ev:"Events",da:"Data"};
+const sel=new Set(),board=document.getElementById("board");
+board.innerHTML=S.map(s=>`<article class="note ${s.p}" data-p="${s.p}" data-id="${s.id}"><span class="pin"></span><button class="nh" aria-expanded="false" aria-controls="b-${s.id}"><svg viewBox="0 0 24 24" aria-hidden="true">${s.i}</svg><div><b>${s.n}</b><span>${s.d}</span></div></button><div class="nb" id="b-${s.id}" hidden><ul>${s.l.map(x=>`<li>${x}</li>`).join("")}</ul><button class="add" aria-pressed="false">Add to my brief</button></div></article>`).join("");
+function tray(){const n=sel.size,t=document.getElementById("trayTxt"),a=document.getElementById("send");
+ document.getElementById("clear").hidden=!n;
+ if(!n){t.innerHTML="Open a note and add what you need. Your brief appears here.";a.setAttribute("aria-disabled","true");a.removeAttribute("target");a.href="#";return}
+ const names=S.filter(s=>sel.has(s.id)).map(s=>s.n);
+ t.innerHTML=`<b>${n} in your brief:</b> ${names.join(", ")}`;
+ a.removeAttribute("aria-disabled");a.target="_blank";a.rel="noopener";
+ a.href="https://wa.me/8801859594728?text="+encodeURIComponent("Hello PAASHAN, I’m interested in: "+names.join(", ")+". Can we talk?")}
+board.addEventListener("click",e=>{const note=e.target.closest(".note");if(!note)return;
+ const h=e.target.closest(".nh"),ad=e.target.closest(".add");
+ if(h){const o=h.getAttribute("aria-expanded")==="true";h.setAttribute("aria-expanded",!o);note.querySelector(".nb").hidden=o;note.classList.toggle("open",!o)}
+ if(ad){const id=note.dataset.id,on=!sel.has(id);on?sel.add(id):sel.delete(id);ad.setAttribute("aria-pressed",on);ad.textContent=on?"Added to brief":"Add to my brief";tray()}});
+document.getElementById("clear").onclick=()=>{sel.clear();board.querySelectorAll(".add").forEach(b=>{b.setAttribute("aria-pressed","false");b.textContent="Add to my brief"});tray()};
+document.getElementById("send").addEventListener("click",e=>{if(e.currentTarget.getAttribute("aria-disabled")==="true")e.preventDefault()});
+function filt(f){document.querySelectorAll(".filters button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===f));
+ board.querySelectorAll(".note").forEach(n=>n.hidden=f!=="all"&&n.dataset.p!==f)}
+document.querySelector(".filters").addEventListener("click",e=>{const b=e.target.closest("button");if(b)filt(b.dataset.f)});
+document.querySelectorAll(".need button").forEach(b=>b.onclick=()=>{filt(b.dataset.need);document.getElementById("services").scrollIntoView();
+ const first=board.querySelector('.note:not([hidden]) .nh');if(first)first.focus({preventScroll:true})});
+const T=[["Talk","We listen to your goals and agree the scope in writing."],["Plan","You approve a clear plan, timeline and price before any work starts."],["Deliver","We produce, publish, run or collect, on time."],["Report","You see what was done and what it achieved."]];
+const tabs=document.getElementById("tabs"),panel=document.getElementById("panel");
+tabs.innerHTML=T.map((t,i)=>`<button role="tab" id="t${i}" aria-selected="${i==0}" aria-controls="panel" tabindex="${i?-1:0}">${i+1}. ${t[0]}</button>`).join("");
+function step(i){tabs.querySelectorAll("button").forEach((b,j)=>{b.setAttribute("aria-selected",i==j);b.tabIndex=i==j?0:-1});panel.setAttribute("aria-labelledby","t"+i);panel.innerHTML=`<strong>${T[i][0]}</strong>${T[i][1]}`}
+tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(b)step([...tabs.children].indexOf(b))});
+tabs.addEventListener("keydown",e=>{const k={ArrowRight:1,ArrowLeft:-1}[e.key];if(!k)return;const c=[...tabs.children],i=(c.findIndex(b=>b.getAttribute("aria-selected")==="true")+k+4)%4;step(i);c[i].focus()});
+step(0);tray();const tr=document.querySelector(".tray");if(window.ResizeObserver)new ResizeObserver(()=>document.documentElement.style.setProperty("--tray",tr.offsetHeight+"px")).observe(tr);
+</script>
+</body>
+</html>
